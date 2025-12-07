@@ -1,0 +1,14 @@
+
+.navLink {
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #222 !important; 
+    transition: color 0.3s;
+}
+
+.navLinkActive,
+.navLink:hover {
+    color: #dc3545 !important; 
+}

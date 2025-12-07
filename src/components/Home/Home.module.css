@@ -1,0 +1,36 @@
+/* Home.module.css */
+
+/* 1. تنسيق القسم الرئيسي (Hero Section) */
+.heroHeader {
+  height: 90vh; /* يملأ 90% من ارتفاع الشاشة */
+  background-color: #f8f9fa; /* خلفية رمادي فاتح جداً */
+  overflow: hidden; /* لمنع ظهور سكرول بار جانبي */
+}
+
+/* 2. تباعد الحروف للعنوان الصغير (Chic Style) */
+.letterSpacing {
+  letter-spacing: 3px;
+}
+
+/* 3. تنسيق الزر ليكون حاد الحواف (Modern Boxy Look) */
+.btnCustom {
+  border-radius: 0 !important;
+  transition: transform 0.3s ease;
+}
+
+.btnCustom:hover {
+  transform: translateY(-3px); /* حركة بسيطة عند الوقوف عليه */
+}
+
+/* 4. تنسيق صورة الموديل */
+.heroImage {
+  max-height: 90vh; /* الصورة تأخذ طول الهيدر */
+  object-fit: contain;
+  /* فلتر خفيف لزيادة التباين والجمال (اختياري) */
+  filter: drop-shadow(10px 10px 20px rgba(0,0,0,0.1)); 
+}
+
+/* 5. لون النصوص المميز (بدل الاعتماد على Global) */
+.textMain {
+  color: #0aad0a;
+}

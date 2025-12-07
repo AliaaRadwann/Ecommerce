@@ -1,0 +1,25 @@
+.product {
+    transition: all 0.3s;
+    background-color: #fff;
+    overflow: hidden;
+    position: relative;
+}
+
+.product:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.textMain {
+    color: #0aad0a;
+}
+
+.btncart{
+    transition: all 0.5s !important;
+    transform: translateY(100%) !important;
+    opacity: 0 !important;
+}
+
+.product:hover .btncart{
+    transform: translateY(0%) !important;
+    opacity: 1 !important;
+}
